@@ -1,0 +1,6 @@
+{
+  "name": "RYTA",
+  "description": "Your ultimate AI Study Companion designed for students, integrating ChatGPT, Claude, Gemini, Microsoft Copilot, DeepSeek, Qwen Chat, and Meta AI with customized revision helpers, interactive flashcards, and local study session trackers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Sparkle Left -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M22,22 L24,26 L28,27 L24,28 L22,32 L20,28 L16,27 L20,26 Z" />
+        
+    <!-- Sparkle Right -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M86,20 L88,24 L92,25 L88,26 L86,30 L84,26 L80,25 L84,24 Z" />
+
+    <!-- Graduation Cap Lid -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L86,40 L54,54 L22,40 Z" />
+
+    <!-- Under-Cap Base -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M36,47 L36,64 C36,72 54,78 54,78 C54,78 72,72 72,64 L72,47" />
+
+    <!-- Tassel -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,40 L80,50 L80,64 C80,67 78,69 76,69 C74,69 72,67 72,64 Z" />
+
+    <!-- Decorative Glow Line -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#60A5FA"
+        android:strokeWidth="1.5"
+        android:pathData="M32,84 L76,84" />
+        
+    <!-- Tiny Book / 'R' Logo Accent inside base -->
+    <path
+        android:fillColor="#1E3A8A"
+        android:pathData="M48,56 C48,56 50,54 54,54 C58,54 60,56 60,56 L60,65 C60,65 58,63 54,63 C50,63 48,65 48,65 Z" />
+
+</vector>
